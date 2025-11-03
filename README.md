@@ -2,6 +2,9 @@
 
 A Flutter application for scheduling reminders with local notifications.
 
+## Demo
+https://github.com/user-attachments/assets/05044de8-4e62-40f3-a7c7-e64579f398de
+
 ## Features
 
 - ✅ Create reminders with custom titles and descriptions
